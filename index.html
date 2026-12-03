@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E9F8E">
+<title>English Training</title>
+<link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="app" class="app">
+  <aside class="side">
+    <a class="brand" href="#/estudar"><img src="assets/icone.svg" alt="" width="36" height="36"><span>English<br><b>Training</b></span></a>
+    <nav id="nav" class="nav" aria-label="Áreas"></nav>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+  <div class="content">
+    <header class="top" id="top"></header>
+    <div id="banner"></div>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<section id="session" class="session" hidden aria-label="Sessão de estudo">
+  <header class="s-top">
+    <button class="icon-btn" data-act="s-close" title="Encerrar sessão" aria-label="Encerrar sessão"></button>
+    <div class="s-title"><strong id="s-mode"></strong><span id="s-count"></span></div>
+    <div class="s-progress" aria-hidden="true"><i id="s-bar"></i></div>
+    <span class="chip" id="s-xp" title="XP nesta sessão"></span>
+    <span class="chip" id="s-clock" title="Tempo ativo"></span>
+    <label class="switch" title="Automático: o microfone abre sozinho após o enunciado"><input type="checkbox" id="s-auto"><span></span><em>Automático</em></label>
+    <button class="btn" data-act="s-pause" id="s-pause"></button>
+    <button class="btn ghost" data-act="s-panel" id="s-panel-btn"></button>
+  </header>
+  <div class="s-body">
+    <div class="s-main">
+      <div id="s-card" class="s-card"></div>
+      <div id="s-status" class="s-status" aria-live="polite"></div>
+      <form id="s-form" class="s-answer" autocomplete="off">
+        <input id="s-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Sua resposta">
+        <button class="btn primary" type="submit">Enviar</button>
+      </form>
+      <div id="s-controls" class="s-controls"></div>
+    </div>
+    <aside id="s-panel" class="s-panel" aria-label="Acertos da sessão"></aside>
+  </div>
+</section>
+
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">Esta aplicação precisa de JavaScript ativado.</p></noscript>
+
+<script src="js/config.js"></script>
+<script src="js/vocab.js"></script>
+<script src="js/normalize.js"></script>
+<script src="js/context.js"></script>
+<script src="js/exercises.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/store.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/speech.js"></script>
+<script src="js/session.js"></script>
+<script src="js/sync.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
